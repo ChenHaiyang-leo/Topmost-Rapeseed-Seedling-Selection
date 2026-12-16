@@ -1,0 +1,6 @@
+numpy>=1.21
+scipy>=1.7
+opencv-python>=4.5
+Pillow>=9
+# Optional for model.py and --weights
+# torch>=1.8
